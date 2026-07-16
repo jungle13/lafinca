@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #E8740C; /* Naranja Finca */
+  --color-primary-dark: #C45D00;
+  --color-primary-darker: #A04A00;
+  --color-secondary: #FFF8F0; /* Crema Cálido */
+  --color-secondary-light: #FFFFFF;
+  --color-accent-red: #D32F2F; /* Rojo Brasa */
+  --color-accent-green: #2E7D32; /* Verde Hoja */
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font-poppins), var(--font-inter), sans-serif;
+  --font-display: var(--font-playfair), var(--font-poppins), serif;
+}
+
+:root {
+  --background: #FFF8F0;
+  --foreground: #3E2723; /* Marrón Madera */
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar para una experiencia más premium */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Utilidades adicionales */
+@layer utilities {
+  .text-shadow-strong {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+  }
+}
